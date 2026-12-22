@@ -1,0 +1,8 @@
+PySide6>=6.5
+matplotlib>=3.7
+numpy>=1.24
+scipy>=1.9
+pytest>=7  # tests only
+# optional, used only by the tests to validate exported files
+ezdxf>=1.0
+gerbonara>=1.0
